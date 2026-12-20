@@ -1,0 +1,33 @@
+﻿{
+    "description":  "Open CC BY 4.0 dataset of 120 high-frequency English academic, algorithms, systems, and AI/cloze vocabulary items curated for Iran\u0027s Master\u0027s \u0026 PhD Computer Engineering (1277), IT (1276), and CS (1209) entrance exams, provided in CSV, JSON, and Anki TSV formats. Free online SRS flashcards \u0026 10-question quiz: https://kunkurcomputer.ir/english-vocab",
+    "upload_type":  "dataset",
+    "related_identifiers":  [
+                                {
+                                    "scheme":  "url",
+                                    "relation":  "isSupplementTo",
+                                    "identifier":  "https://kunkurcomputer.ir/english-vocab"
+                                },
+                                {
+                                    "scheme":  "url",
+                                    "relation":  "isDocumentedBy",
+                                    "identifier":  "https://kunkurcomputer.ir/guides/master-computer-english-vocabulary-strategy-1406"
+                                }
+                            ],
+    "creators":  [
+                     {
+                         "affiliation":  "Konkur Computer (kunkurcomputer.ir)",
+                         "name":  "Rostami, Mohammad"
+                     }
+                 ],
+    "keywords":  [
+                     "English Vocabulary",
+                     "Anki",
+                     "Flashcards",
+                     "Computer Science",
+                     "Iran",
+                     "Konkur",
+                     "Education"
+                 ],
+    "title":  "Konkur Computer 1406 — 120 High-Frequency Academic \u0026 Technical English Vocabulary Dataset \u0026 Anki Deck",
+    "license":  "cc-by-4.0"
+}
