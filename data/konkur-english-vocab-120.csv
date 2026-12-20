@@ -1,0 +1,121 @@
+﻿id,word,pos,persian,synonym,category,tier,example
+ubiquitous,ubiquitous,adj,همه‌جاحاضر، فراگیر,"omnipresent, pervasive",academic,حیاتی,Ubiquitous computing embeds microprocessors into everyday objects.
+mitigate,mitigate,verb,کاهش دادن، تخفیف دادن,"alleviate, lessen",academic,حیاتی,Caching strategies help mitigate latency in distributed systems.
+paradigm,paradigm,noun,الگو، چارچوب فکری,"model, framework",academic,حیاتی,Object-oriented design shifted the dominant programming paradigm.
+ambiguous,ambiguous,adj,مبهم، دوپهلو,"vague, equivocal",academic,حیاتی,An ambiguous grammar yields two distinct parse trees for one string.
+redundant,redundant,adj,افزونه، تکراری و اضافی,"superfluous, repetitive",academic,حیاتی,Database normalization removes redundant records across tables.
+feasible,feasible,adj,عملی، شدنی، امکان‌پذیر,"viable, practicable",academic,حیاتی,Exhaustive search is rarely feasible for large NP-hard instances.
+pragmatic,pragmatic,adj,عمل‌گرایانه، کاربردی,"practical, realistic",academic,حیاتی,Engineers adopt pragmatic heuristics when exact solutions are slow.
+obsolete,obsolete,adj,منسوخ، از رده خارج,"outdated, archaic",academic,حیاتی,Rapid hardware progress renders legacy protocols obsolete.
+intricate,intricate,adj,پیچیده و ظریف,"complex, elaborate",academic,پرتکرار,Modern compilers perform intricate instruction-level optimizations.
+ephemeral,ephemeral,adj,گذرا، کوتاه‌عمر، ناپایدار,"transient, fleeting",academic,پرتکرار,Ephemeral ports are assigned temporarily for client connections.
+resilient,resilient,adj,تاب‌آور، مقاوم در برابر خطا,"robust, fault-tolerant",academic,حیاتی,Replication makes cloud storage resilient to single-node failures.
+coherent,coherent,adj,منسجم، سازگار,"consistent, logical",academic,حیاتی,Multicore CPUs rely on protocols to keep private caches coherent.
+empirical,empirical,adj,تجربی، مبتنی بر آزمایش,"experimental, observational",academic,حیاتی,Empirical benchmarks confirm the theoretical speedup of the index.
+arbitrary,arbitrary,adj,دلخواه، اختیاری,"random, discretionary",academic,حیاتی,A Turing machine can simulate an arbitrary finite computation.
+inherent,inherent,adj,ذاتی، نهفته,"intrinsic, built-in",academic,حیاتی,There is an inherent trade-off between consistency and availability.
+converge,converge,verb,همگرا شدن، به یک نقطه رسیدن,"approach, coincide",academic,حیاتی,Gradient descent may fail to converge if the learning rate is too high.
+proliferate,proliferate,verb,به‌سرعت گسترش یافتن,"multiply, spread",academic,پرتکرار,IoT devices have proliferated across industrial monitoring networks.
+deteriorate,deteriorate,verb,بدتر شدن، افت کردن,"degrade, worsen",academic,پرتکرار,System performance deteriorates sharply when thrashing begins.
+alleviate,alleviate,verb,تسکین دادن، سبک‌تر کردن,"ease, mitigate",academic,پرتکرار,Virtual memory helps alleviate physical RAM size constraints.
+exacerbate,exacerbate,verb,تشدید کردن، بدتر کردن,"aggravate, intensify",academic,حیاتی,Unbounded retries can exacerbate network congestion during outages.
+scrutinize,scrutinize,verb,موشکافانه بررسی کردن,"examine, inspect",academic,پرتکرار,Security auditors scrutinize authentication flows for edge cases.
+corroborate,corroborate,verb,تأیید و پشتیبانی کردن,"confirm, substantiate",academic,پرتکرار,Independent traces corroborate the memory-leak hypothesis.
+stipulate,stipulate,verb,شرط کردن، تصریح کردن,"specify, require",academic,پرتکرار,Protocol RFCs stipulate exact header lengths and flag meanings.
+substantiate,substantiate,verb,با سند اثبات کردن,"verify, validate",academic,پرتکرار,Ablation studies substantiate the contribution of each neural layer.
+discrepancy,discrepancy,noun,اختلاف، ناهمخوانی,"mismatch, divergence",academic,حیاتی,A checksum detects any discrepancy between sent and received bits.
+anomaly,anomaly,noun,ناهنجاری، رفتار غیرعادی,"irregularity, outlier",academic,حیاتی,Intrusion detection models flag traffic anomalies in real time.
+bottleneck,bottleneck,noun,گلوگاه (عامل محدودکنندهٔ سرعت),"constraint, choke point",academic,حیاتی,Disk I/O often becomes the main bottleneck in database queries.
+threshold,threshold,noun,آستانه، حد مرز,"limit, boundary",academic,حیاتی,"When the load factor exceeds a threshold, the hash table resizes."
+caveat,caveat,noun,هشدار، شرط احتیاطی,"warning, proviso",academic,پرتکرار,One caveat of greedy algorithms is that local optima may mislead.
+viable,viable,adj,پایدار و قابل اجرا,"feasible, workable",academic,پرتکرار,Approximation algorithms offer a viable alternative to exact solvers.
+stringent,stringent,adj,سخت‌گیرانه، دقیق,"strict, rigorous",academic,پرتکرار,Real-time operating systems enforce stringent deadline guarantees.
+plausible,plausible,adj,پذیرفتنی، محتمل,"credible, reasonable",academic,پرتکرار,Bayes' rule updates the probability of each plausible explanation.
+negligible,negligible,adj,ناچیز، قابل صرف‌نظر,"trivial, insignificant",academic,حیاتی,"For large inputs, lower-order complexity terms become negligible."
+conducive,conducive,adj,مساعد، کمک‌کننده به,"favorable, helpful",academic,پرتکرار,Modular architecture is conducive to unit testing and maintenance.
+detrimental,detrimental,adj,زیان‌آور، مخرب,"harmful, damaging",academic,حیاتی,Excessive context switching is detrimental to CPU throughput.
+prevalent,prevalent,adj,رایج، متداول,"widespread, common",academic,حیاتی,Phishing remains the most prevalent initial attack vector.
+circumvent,circumvent,verb,دور زدن (محدودیت یا مانع),"bypass, evade",academic,پرتکرار,Attackers attempt to circumvent input sanitization filters.
+disseminate,disseminate,verb,انتشار و توزیع کردن,"distribute, broadcast",academic,پرتکرار,Gossip protocols disseminate state updates across cluster nodes.
+elucidate,elucidate,verb,شفاف و روشن توضیح دادن,"clarify, explain",academic,پرتکرار,State diagrams elucidate transitions inside finite automata.
+sporadic,sporadic,adj,پراکنده، نامنظم و گاه‌به‌گاه,"intermittent, occasional",academic,پرتکرار,Sporadic race conditions are notoriously difficult to reproduce.
+asymptotic,asymptotic,adj,مجانبی (در حد ورودی بزرگ),"limiting, large-n",algorithms,تخصصی,Asymptotic analysis ignores constant factors and low-order terms.
+amortized,amortized,adj,سرشکن (میانگین روی دنبالهٔ عملیات),averaged over sequence,algorithms,تخصصی,Dynamic array append runs in O(1) amortized time.
+heuristic,heuristic,noun/adj,ابتکاری، مکاشفه‌ای,"rule-of-thumb, guiding",algorithms,حیاتی,An admissible heuristic never overestimates the true goal cost.
+deterministic,deterministic,adj,قطعی، معین,"predictable, fixed-transition",algorithms,حیاتی,Every NFA can be converted into an equivalent deterministic DFA.
+tractable,tractable,adj,قابل حل در زمان چندجمله‌ای,"solvable efficiently, polynomial",algorithms,تخصصی,Problems in class P are generally considered computationally tractable.
+intractable,intractable,adj,صعب‌الحل (نیازمند زمان نمایی),"unmanageable, exponential",algorithms,تخصصی,Exact traveling salesman optimization becomes intractable at scale.
+decidable,decidable,adj,تصمیم‌پذیر (بازگشتی),"recursive, halting-decidable",algorithms,تخصصی,Membership in any context-free language is decidable via CYK.
+recursive,recursive,adj,بازگشتی,self-referential,algorithms,حیاتی,Divide-and-conquer algorithms rely on recursive subproblems.
+exhaustive,exhaustive,adj,فراگیر، تمام‌حالت‌نگر,"comprehensive, brute-force",algorithms,حیاتی,Branch-and-bound prunes branches to avoid exhaustive enumeration.
+optimal,optimal,adj,بهینه,best possible,algorithms,حیاتی,Dynamic programming requires optimal substructure and overlapping subproblems.
+invariant,invariant,noun/adj,ناوردا (شرط ثابت در طول حلقه),unchanging property,algorithms,تخصصی,Loop invariants formally prove the correctness of insertion sort.
+traversal,traversal,noun,پیمایش (درخت یا گراف),systematic visit,algorithms,تخصصی,Inorder traversal of a BST outputs keys in sorted order.
+bipartite,bipartite,adj,دوبخشی (گراف بدون دور فرد),two-colorable,algorithms,تخصصی,A graph is bipartite if and only if it contains no odd-length cycle.
+acyclic,acyclic,adj,بدون دور,cycle-free,algorithms,تخصصی,Topological sorting applies only to directed acyclic graphs (DAGs).
+collision,collision,noun,تصادم (در جدول درهم‌سازی یا شبکه),"clash, overlap",algorithms,حیاتی,Separate chaining resolves hash collisions using linked buckets.
+spurious,spurious,adj,کاذب، جعلی، ظاهری,"false, bogus",algorithms,پرتکرار,Rabin-Karp verifies matches to filter out spurious hash hits.
+recurrence,recurrence,noun,رابطهٔ بازگشتی، تکرار,recursive equation,algorithms,تخصصی,The Master Theorem solves divide-and-conquer recurrences quickly.
+auxiliary,auxiliary,adj,کمکی (مثل حافظهٔ کمکی),"supplementary, helper",algorithms,حیاتی,"Merge sort requires O(n) auxiliary space, unlike in-place heapsort."
+partition,partition,verb/noun,افراز کردن، بخش‌بندی,"split, divide",algorithms,حیاتی,Quicksort partitions elements around a chosen pivot.
+pruning,pruning,noun,هرس کردن (حذف شاخه‌های اضافی),"trimming, cut-off",algorithms,تخصصی,Alpha-beta pruning eliminates game-tree branches safely.
+reducible,reducible,adj,کاهش‌پذیر (قابل تبدیل به مسئلهٔ دیگر),transformable,algorithms,تخصصی,3-SAT is polynomial-time reducible to Independent Set.
+enumerate,enumerate,verb,برشمردن، شمارش ترتیبی کردن,"list, count one by one",algorithms,پرتکرار,A Turing machine can enumerate every string in a recursively enumerable set.
+contiguous,contiguous,adj,پیوسته و مجاور (در حافظه),"adjacent, consecutive",algorithms,حیاتی,Arrays store elements in contiguous memory locations for O(1) indexing.
+sparse,sparse,adj,تُنُک (کم‌یال یا پر از صفر),"thinly populated, scattered",algorithms,حیاتی,Adjacency lists save memory compared to matrices on sparse graphs.
+dense,dense,adj,چگال، متراکم (پریال),"crowded, compact",algorithms,پرتکرار,Prim's algorithm with an array works well on dense graphs.
+monotonic,monotonic,adj,یکنوا (صعودی یا نزولی),non-decreasing / non-increasing,algorithms,تخصصی,Binary search requires a monotonic predicate over the search space.
+degenerate,degenerate,adj,واگرا / نامتوازنِ حدی (مثل درخت زنجیره‌ای),"skewed, degraded",algorithms,تخصصی,Inserting sorted keys into a naive BST creates a degenerate tree.
+subsequent,subsequent,adj,بعدی، متعاقب,"following, ensuing",algorithms,حیاتی,Memoization stores subproblem results for subsequent lookups.
+precede,precede,verb,مقدم بودن، پیش از چیزی آمدن,"come before, antedate",algorithms,حیاتی,"In a DAG, prerequisites must precede dependent tasks."
+finite,finite,adj,متناهی، محدود,"bounded, limited",algorithms,حیاتی,A finite automaton recognizes exactly the class of regular languages.
+concurrency,concurrency,noun,هم‌روندی (پیشرفت هم‌زمان چند وظیفه),overlapping execution,systems,حیاتی,Mutex locks coordinate concurrency across shared memory threads.
+deadlock,deadlock,noun,بن‌بست (انتظار چرخه‌ای بی‌پایان),circular wait stalemate,systems,حیاتی,Breaking circular wait prevents deadlock among competing processes.
+starvation,starvation,noun,گرسنگی (محرومیت طولانی از منبع),indefinite blocking,systems,حیاتی,Aging resolves starvation in strict priority CPU scheduling.
+preemptive,preemptive,adj,قبضه‌کننده (قابل قطع وسط اجرا),interruptible,systems,تخصصی,Round-robin is a preemptive scheduler driven by a time quantum.
+throughput,throughput,noun,گذردهی (تعداد کار در واحد زمان),"processing rate, capacity",systems,حیاتی,Instruction pipelining increases CPU throughput without lowering single-instruction latency.
+latency,latency,noun,تأخیر (زمان پاسخ),"delay, response time",systems,حیاتی,L1 cache hits drastically cut memory access latency.
+thrashing,thrashing,noun,تراشینگ (افت شدید به دلیل صفحه‌بندی پیاپی),excessive paging,systems,تخصصی,Working-set allocation protects systems from virtual memory thrashing.
+fragmentation,fragmentation,noun,تکه‌تکه‌شدگی حافظه,splitting into unused gaps,systems,تخصصی,Paging eliminates external fragmentation at the cost of minor internal waste.
+hazard,hazard,noun,مخاطره (در خط لوله پردازنده),"pipeline conflict, risk",systems,تخصصی,Operand forwarding mitigates most data hazards in a 5-stage pipeline.
+coherence,coherence,noun,انسجام (حافظهٔ نهان چندپردازنده),uniform memory view,systems,تخصصی,MESI snooping maintains cache coherence across processor cores.
+volatile,volatile,adj,فرّار (پاک‌شونده با قطع برق),"temporary, non-persistent",systems,حیاتی,"DRAM is volatile memory, whereas flash storage is non-volatile."
+encapsulation,encapsulation,noun,کپسوله‌سازی (افزودن سرآیند یا پنهان‌کردن جزئیات),"wrapping, information hiding",systems,تخصصی,Each network layer adds its own header through encapsulation.
+congestion,congestion,noun,ازدحام (ترافیک شبکه),"overload, bottlenecking",systems,حیاتی,TCP reduces its congestion window upon detecting packet loss.
+routing,routing,noun,مسیریابی,path selection,systems,حیاتی,Link-state routing uses Dijkstra's algorithm to build forwarding tables.
+authentication,authentication,noun,احراز هویت,identity verification,systems,حیاتی,Digital signatures provide message authentication and non-repudiation.
+integrity,integrity,noun,یکپارچگی و دست‌نخوردگی داده,"intactness, soundness",systems,حیاتی,Cryptographic hashes guarantee data integrity during transmission.
+confidentiality,confidentiality,noun,محرمانگی,"secrecy, privacy",systems,حیاتی,Symmetric encryption ensures confidentiality over untrusted channels.
+vulnerability,vulnerability,noun,آسیب‌پذیری امنیتی,"weakness, flaw",systems,حیاتی,Buffer overflows remain a classic memory-safety vulnerability.
+immutable,immutable,adj,تغییرناپذیر,"unchangeable, constant",systems,پرتکرار,Immutable data structures simplify safe sharing across threads.
+overhead,overhead,noun,سربار (هزینهٔ اضافی زمان یا حافظه),"extra cost, administrative burden",systems,حیاتی,Kernel-level threads incur higher context-switch overhead than coroutines.
+granularity,granularity,noun,ریزدانگی، مقیاس تفکیک,level of detail,systems,تخصصی,Row-level locking offers finer granularity than table-level locking.
+atomicity,atomicity,noun,اتمیک‌بودن (همه یا هیچ در تراکنش),indivisibility,systems,تخصصی,Write-ahead logging enforces transaction atomicity after crashes.
+isolation,isolation,noun,انزوا، جداسازی هم‌زمان,separation,systems,تخصصی,Strict two-phase locking guarantees serializable transaction isolation.
+allocation,allocation,noun,تخصیص (حافظه یا منبع),"assignment, allotment",systems,حیاتی,Indexed file allocation supports fast direct access to disk blocks.
+interrupt,interrupt,noun/verb,وقفه (سیگنال سخت‌افزاری یا نرم‌افزاری),"hardware signal, suspend",systems,حیاتی,An I/O interrupt notifies the CPU that a disk transfer has finished.
+locality,locality,noun,محلیت (زمانی و مکانی در حافظه),spatial/temporal proximity,systems,تخصصی,Cache hierarchies succeed because programs exhibit strong locality of reference.
+bandwidth,bandwidth,noun,پهنای باند (ظرفیت انتقال),data transfer capacity,systems,حیاتی,Compression saves network bandwidth at the expense of CPU cycles.
+scalability,scalability,noun,مقیاس‌پذیری,growth adaptability,systems,حیاتی,Stateless microservices improve horizontal scalability under load spikes.
+albeit,albeit,conj,اگرچه، هرچند (بسیار پرتکرار در کلوزتست),"although, even though",ai-cloze,حیاتی,"The model achieved high accuracy, albeit with higher training cost."
+whereas,whereas,conj,در حالی که (مقایسهٔ تضاد),"while, in contrast",ai-cloze,حیاتی,"BFS uses a queue, whereas DFS relies on a stack."
+nonetheless,nonetheless,adv,با این حال، با وجود این,"nevertheless, however",ai-cloze,حیاتی,"Quicksort has O(n^2) worst case; nonetheless, it is fast in practice."
+consequently,consequently,adv,در نتیجه، در پی آن,"therefore, hence",ai-cloze,حیاتی,"The graph contains a negative cycle; consequently, no shortest path exists."
+conversely,conversely,adv,برعکس، به عکس,"on the contrary, inversely",ai-cloze,حیاتی,"Every regular language is context-free; conversely, not all CFLs are regular."
+pertaining,pertaining to,prep,مربوط به، در ارتباط با,"relating to, regarding",ai-cloze,پرتکرار,Metadata stores fields pertaining to file permissions and timestamps.
+entail,entail,verb,مستلزم بودن، در پی داشتن (منطق: استلزام),"involve, logically imply",ai-cloze,حیاتی,A knowledge base entails a query if every satisfying model makes it true.
+infer,infer,verb,استنتاج کردن، استنباط کردن,"deduce, conclude",ai-cloze,حیاتی,Bayesian networks infer posterior probabilities from observed evidence.
+stochastic,stochastic,adj,تصادفی، غیرقطعیِ احتمالی,"probabilistic, random",ai-cloze,تخصصی,Stochastic gradient descent estimates updates using mini-batches.
+posterior,posterior,adj/noun,پسین (احتمال پس از مشاهدهٔ شواهد),updated conditional probability,ai-cloze,تخصصی,Naive Bayes classifies samples by maximizing the posterior probability.
+overfitting,overfitting,noun,بیش‌برازش (حفظ کردن دادهٔ آموزش),high variance memorization,ai-cloze,تخصصی,Dropout and L2 regularization help prevent overfitting in neural nets.
+generalization,generalization,noun,تعمیم‌پذیری (عملکرد روی دادهٔ ندیده),out-of-sample performance,ai-cloze,تخصصی,Cross-validation estimates a classifier's generalization error.
+discriminative,discriminative,adj,تمییزدهنده (مدل مستقیم مرز تصمیم),boundary-learning,ai-cloze,تخصصی,"Logistic regression is discriminative, whereas Naive Bayes is generative."
+generative,generative,adj,مولد (مدل توزیع توأم داده‌ها),joint-distribution model,ai-cloze,تخصصی,"Generative models learn P(X, Y) and can sample new instances."
+adversarial,adversarial,adj,تخاصمی، حریف‌محور (بازی و امنیت هوش),"competitive, opponent-based",ai-cloze,تخصصی,Minimax search models adversarial two-player zero-sum games.
+admissible,admissible,adj,قابل قبول (در A*: کمتر یا مساوی هزینهٔ واقعی),"optimistic, valid",ai-cloze,تخصصی,Tree-search A* guarantees optimality when its heuristic is admissible.
+consistent,consistent,adj,سازگار (یکنوا در گراف A*),"monotonic, coherent",ai-cloze,حیاتی,Every consistent heuristic in A* is also admissible.
+inference,inference,noun,استنتاج (در منطق یا زمان اجرای مدل),"deduction, reasoning",ai-cloze,حیاتی,Resolution is a sound and refutation-complete inference rule.
+utility,utility,noun,مطلوبیت (تابع ارزش در تصمیم‌گیری هوش),"usefulness, expected value",ai-cloze,پرتکرار,Rational agents act to maximize expected utility under uncertainty.
+constraint,constraint,noun,قید، محدودیت (در مسائل CSP),"restriction, condition",ai-cloze,حیاتی,Arc consistency tightens domains before backtracking in a CSP.
+notwithstanding,notwithstanding,prep/adv,علی‌رغم، با وجود,"despite, in spite of",ai-cloze,پرتکرار,"Notwithstanding its simplicity, Naive Bayes excels on text classification."
+thereby,thereby,adv,بدین وسیله، از این طریق,"thus, by that means",ai-cloze,حیاتی,"Hashing maps keys directly to indices, thereby avoiding linear scans."

@@ -1,0 +1,120 @@
+ubiquitous (adj)	همه‌جاحاضر، فراگیر — Synonym: omnipresent, pervasive — Example: Ubiquitous computing embeds microprocessors into everyday objects.	konkur-computer-1406 academic
+mitigate (verb)	کاهش دادن، تخفیف دادن — Synonym: alleviate, lessen — Example: Caching strategies help mitigate latency in distributed systems.	konkur-computer-1406 academic
+paradigm (noun)	الگو، چارچوب فکری — Synonym: model, framework — Example: Object-oriented design shifted the dominant programming paradigm.	konkur-computer-1406 academic
+ambiguous (adj)	مبهم، دوپهلو — Synonym: vague, equivocal — Example: An ambiguous grammar yields two distinct parse trees for one string.	konkur-computer-1406 academic
+redundant (adj)	افزونه، تکراری و اضافی — Synonym: superfluous, repetitive — Example: Database normalization removes redundant records across tables.	konkur-computer-1406 academic
+feasible (adj)	عملی، شدنی، امکان‌پذیر — Synonym: viable, practicable — Example: Exhaustive search is rarely feasible for large NP-hard instances.	konkur-computer-1406 academic
+pragmatic (adj)	عمل‌گرایانه، کاربردی — Synonym: practical, realistic — Example: Engineers adopt pragmatic heuristics when exact solutions are slow.	konkur-computer-1406 academic
+obsolete (adj)	منسوخ، از رده خارج — Synonym: outdated, archaic — Example: Rapid hardware progress renders legacy protocols obsolete.	konkur-computer-1406 academic
+intricate (adj)	پیچیده و ظریف — Synonym: complex, elaborate — Example: Modern compilers perform intricate instruction-level optimizations.	konkur-computer-1406 academic
+ephemeral (adj)	گذرا، کوتاه‌عمر، ناپایدار — Synonym: transient, fleeting — Example: Ephemeral ports are assigned temporarily for client connections.	konkur-computer-1406 academic
+resilient (adj)	تاب‌آور، مقاوم در برابر خطا — Synonym: robust, fault-tolerant — Example: Replication makes cloud storage resilient to single-node failures.	konkur-computer-1406 academic
+coherent (adj)	منسجم، سازگار — Synonym: consistent, logical — Example: Multicore CPUs rely on protocols to keep private caches coherent.	konkur-computer-1406 academic
+empirical (adj)	تجربی، مبتنی بر آزمایش — Synonym: experimental, observational — Example: Empirical benchmarks confirm the theoretical speedup of the index.	konkur-computer-1406 academic
+arbitrary (adj)	دلخواه، اختیاری — Synonym: random, discretionary — Example: A Turing machine can simulate an arbitrary finite computation.	konkur-computer-1406 academic
+inherent (adj)	ذاتی، نهفته — Synonym: intrinsic, built-in — Example: There is an inherent trade-off between consistency and availability.	konkur-computer-1406 academic
+converge (verb)	همگرا شدن، به یک نقطه رسیدن — Synonym: approach, coincide — Example: Gradient descent may fail to converge if the learning rate is too high.	konkur-computer-1406 academic
+proliferate (verb)	به‌سرعت گسترش یافتن — Synonym: multiply, spread — Example: IoT devices have proliferated across industrial monitoring networks.	konkur-computer-1406 academic
+deteriorate (verb)	بدتر شدن، افت کردن — Synonym: degrade, worsen — Example: System performance deteriorates sharply when thrashing begins.	konkur-computer-1406 academic
+alleviate (verb)	تسکین دادن، سبک‌تر کردن — Synonym: ease, mitigate — Example: Virtual memory helps alleviate physical RAM size constraints.	konkur-computer-1406 academic
+exacerbate (verb)	تشدید کردن، بدتر کردن — Synonym: aggravate, intensify — Example: Unbounded retries can exacerbate network congestion during outages.	konkur-computer-1406 academic
+scrutinize (verb)	موشکافانه بررسی کردن — Synonym: examine, inspect — Example: Security auditors scrutinize authentication flows for edge cases.	konkur-computer-1406 academic
+corroborate (verb)	تأیید و پشتیبانی کردن — Synonym: confirm, substantiate — Example: Independent traces corroborate the memory-leak hypothesis.	konkur-computer-1406 academic
+stipulate (verb)	شرط کردن، تصریح کردن — Synonym: specify, require — Example: Protocol RFCs stipulate exact header lengths and flag meanings.	konkur-computer-1406 academic
+substantiate (verb)	با سند اثبات کردن — Synonym: verify, validate — Example: Ablation studies substantiate the contribution of each neural layer.	konkur-computer-1406 academic
+discrepancy (noun)	اختلاف، ناهمخوانی — Synonym: mismatch, divergence — Example: A checksum detects any discrepancy between sent and received bits.	konkur-computer-1406 academic
+anomaly (noun)	ناهنجاری، رفتار غیرعادی — Synonym: irregularity, outlier — Example: Intrusion detection models flag traffic anomalies in real time.	konkur-computer-1406 academic
+bottleneck (noun)	گلوگاه (عامل محدودکنندهٔ سرعت) — Synonym: constraint, choke point — Example: Disk I/O often becomes the main bottleneck in database queries.	konkur-computer-1406 academic
+threshold (noun)	آستانه، حد مرز — Synonym: limit, boundary — Example: When the load factor exceeds a threshold, the hash table resizes.	konkur-computer-1406 academic
+caveat (noun)	هشدار، شرط احتیاطی — Synonym: warning, proviso — Example: One caveat of greedy algorithms is that local optima may mislead.	konkur-computer-1406 academic
+viable (adj)	پایدار و قابل اجرا — Synonym: feasible, workable — Example: Approximation algorithms offer a viable alternative to exact solvers.	konkur-computer-1406 academic
+stringent (adj)	سخت‌گیرانه، دقیق — Synonym: strict, rigorous — Example: Real-time operating systems enforce stringent deadline guarantees.	konkur-computer-1406 academic
+plausible (adj)	پذیرفتنی، محتمل — Synonym: credible, reasonable — Example: Bayes' rule updates the probability of each plausible explanation.	konkur-computer-1406 academic
+negligible (adj)	ناچیز، قابل صرف‌نظر — Synonym: trivial, insignificant — Example: For large inputs, lower-order complexity terms become negligible.	konkur-computer-1406 academic
+conducive (adj)	مساعد، کمک‌کننده به — Synonym: favorable, helpful — Example: Modular architecture is conducive to unit testing and maintenance.	konkur-computer-1406 academic
+detrimental (adj)	زیان‌آور، مخرب — Synonym: harmful, damaging — Example: Excessive context switching is detrimental to CPU throughput.	konkur-computer-1406 academic
+prevalent (adj)	رایج، متداول — Synonym: widespread, common — Example: Phishing remains the most prevalent initial attack vector.	konkur-computer-1406 academic
+circumvent (verb)	دور زدن (محدودیت یا مانع) — Synonym: bypass, evade — Example: Attackers attempt to circumvent input sanitization filters.	konkur-computer-1406 academic
+disseminate (verb)	انتشار و توزیع کردن — Synonym: distribute, broadcast — Example: Gossip protocols disseminate state updates across cluster nodes.	konkur-computer-1406 academic
+elucidate (verb)	شفاف و روشن توضیح دادن — Synonym: clarify, explain — Example: State diagrams elucidate transitions inside finite automata.	konkur-computer-1406 academic
+sporadic (adj)	پراکنده، نامنظم و گاه‌به‌گاه — Synonym: intermittent, occasional — Example: Sporadic race conditions are notoriously difficult to reproduce.	konkur-computer-1406 academic
+asymptotic (adj)	مجانبی (در حد ورودی بزرگ) — Synonym: limiting, large-n — Example: Asymptotic analysis ignores constant factors and low-order terms.	konkur-computer-1406 algorithms
+amortized (adj)	سرشکن (میانگین روی دنبالهٔ عملیات) — Synonym: averaged over sequence — Example: Dynamic array append runs in O(1) amortized time.	konkur-computer-1406 algorithms
+heuristic (noun/adj)	ابتکاری، مکاشفه‌ای — Synonym: rule-of-thumb, guiding — Example: An admissible heuristic never overestimates the true goal cost.	konkur-computer-1406 algorithms
+deterministic (adj)	قطعی، معین — Synonym: predictable, fixed-transition — Example: Every NFA can be converted into an equivalent deterministic DFA.	konkur-computer-1406 algorithms
+tractable (adj)	قابل حل در زمان چندجمله‌ای — Synonym: solvable efficiently, polynomial — Example: Problems in class P are generally considered computationally tractable.	konkur-computer-1406 algorithms
+intractable (adj)	صعب‌الحل (نیازمند زمان نمایی) — Synonym: unmanageable, exponential — Example: Exact traveling salesman optimization becomes intractable at scale.	konkur-computer-1406 algorithms
+decidable (adj)	تصمیم‌پذیر (بازگشتی) — Synonym: recursive, halting-decidable — Example: Membership in any context-free language is decidable via CYK.	konkur-computer-1406 algorithms
+recursive (adj)	بازگشتی — Synonym: self-referential — Example: Divide-and-conquer algorithms rely on recursive subproblems.	konkur-computer-1406 algorithms
+exhaustive (adj)	فراگیر، تمام‌حالت‌نگر — Synonym: comprehensive, brute-force — Example: Branch-and-bound prunes branches to avoid exhaustive enumeration.	konkur-computer-1406 algorithms
+optimal (adj)	بهینه — Synonym: best possible — Example: Dynamic programming requires optimal substructure and overlapping subproblems.	konkur-computer-1406 algorithms
+invariant (noun/adj)	ناوردا (شرط ثابت در طول حلقه) — Synonym: unchanging property — Example: Loop invariants formally prove the correctness of insertion sort.	konkur-computer-1406 algorithms
+traversal (noun)	پیمایش (درخت یا گراف) — Synonym: systematic visit — Example: Inorder traversal of a BST outputs keys in sorted order.	konkur-computer-1406 algorithms
+bipartite (adj)	دوبخشی (گراف بدون دور فرد) — Synonym: two-colorable — Example: A graph is bipartite if and only if it contains no odd-length cycle.	konkur-computer-1406 algorithms
+acyclic (adj)	بدون دور — Synonym: cycle-free — Example: Topological sorting applies only to directed acyclic graphs (DAGs).	konkur-computer-1406 algorithms
+collision (noun)	تصادم (در جدول درهم‌سازی یا شبکه) — Synonym: clash, overlap — Example: Separate chaining resolves hash collisions using linked buckets.	konkur-computer-1406 algorithms
+spurious (adj)	کاذب، جعلی، ظاهری — Synonym: false, bogus — Example: Rabin-Karp verifies matches to filter out spurious hash hits.	konkur-computer-1406 algorithms
+recurrence (noun)	رابطهٔ بازگشتی، تکرار — Synonym: recursive equation — Example: The Master Theorem solves divide-and-conquer recurrences quickly.	konkur-computer-1406 algorithms
+auxiliary (adj)	کمکی (مثل حافظهٔ کمکی) — Synonym: supplementary, helper — Example: Merge sort requires O(n) auxiliary space, unlike in-place heapsort.	konkur-computer-1406 algorithms
+partition (verb/noun)	افراز کردن، بخش‌بندی — Synonym: split, divide — Example: Quicksort partitions elements around a chosen pivot.	konkur-computer-1406 algorithms
+pruning (noun)	هرس کردن (حذف شاخه‌های اضافی) — Synonym: trimming, cut-off — Example: Alpha-beta pruning eliminates game-tree branches safely.	konkur-computer-1406 algorithms
+reducible (adj)	کاهش‌پذیر (قابل تبدیل به مسئلهٔ دیگر) — Synonym: transformable — Example: 3-SAT is polynomial-time reducible to Independent Set.	konkur-computer-1406 algorithms
+enumerate (verb)	برشمردن، شمارش ترتیبی کردن — Synonym: list, count one by one — Example: A Turing machine can enumerate every string in a recursively enumerable set.	konkur-computer-1406 algorithms
+contiguous (adj)	پیوسته و مجاور (در حافظه) — Synonym: adjacent, consecutive — Example: Arrays store elements in contiguous memory locations for O(1) indexing.	konkur-computer-1406 algorithms
+sparse (adj)	تُنُک (کم‌یال یا پر از صفر) — Synonym: thinly populated, scattered — Example: Adjacency lists save memory compared to matrices on sparse graphs.	konkur-computer-1406 algorithms
+dense (adj)	چگال، متراکم (پریال) — Synonym: crowded, compact — Example: Prim's algorithm with an array works well on dense graphs.	konkur-computer-1406 algorithms
+monotonic (adj)	یکنوا (صعودی یا نزولی) — Synonym: non-decreasing / non-increasing — Example: Binary search requires a monotonic predicate over the search space.	konkur-computer-1406 algorithms
+degenerate (adj)	واگرا / نامتوازنِ حدی (مثل درخت زنجیره‌ای) — Synonym: skewed, degraded — Example: Inserting sorted keys into a naive BST creates a degenerate tree.	konkur-computer-1406 algorithms
+subsequent (adj)	بعدی، متعاقب — Synonym: following, ensuing — Example: Memoization stores subproblem results for subsequent lookups.	konkur-computer-1406 algorithms
+precede (verb)	مقدم بودن، پیش از چیزی آمدن — Synonym: come before, antedate — Example: In a DAG, prerequisites must precede dependent tasks.	konkur-computer-1406 algorithms
+finite (adj)	متناهی، محدود — Synonym: bounded, limited — Example: A finite automaton recognizes exactly the class of regular languages.	konkur-computer-1406 algorithms
+concurrency (noun)	هم‌روندی (پیشرفت هم‌زمان چند وظیفه) — Synonym: overlapping execution — Example: Mutex locks coordinate concurrency across shared memory threads.	konkur-computer-1406 systems
+deadlock (noun)	بن‌بست (انتظار چرخه‌ای بی‌پایان) — Synonym: circular wait stalemate — Example: Breaking circular wait prevents deadlock among competing processes.	konkur-computer-1406 systems
+starvation (noun)	گرسنگی (محرومیت طولانی از منبع) — Synonym: indefinite blocking — Example: Aging resolves starvation in strict priority CPU scheduling.	konkur-computer-1406 systems
+preemptive (adj)	قبضه‌کننده (قابل قطع وسط اجرا) — Synonym: interruptible — Example: Round-robin is a preemptive scheduler driven by a time quantum.	konkur-computer-1406 systems
+throughput (noun)	گذردهی (تعداد کار در واحد زمان) — Synonym: processing rate, capacity — Example: Instruction pipelining increases CPU throughput without lowering single-instruction latency.	konkur-computer-1406 systems
+latency (noun)	تأخیر (زمان پاسخ) — Synonym: delay, response time — Example: L1 cache hits drastically cut memory access latency.	konkur-computer-1406 systems
+thrashing (noun)	تراشینگ (افت شدید به دلیل صفحه‌بندی پیاپی) — Synonym: excessive paging — Example: Working-set allocation protects systems from virtual memory thrashing.	konkur-computer-1406 systems
+fragmentation (noun)	تکه‌تکه‌شدگی حافظه — Synonym: splitting into unused gaps — Example: Paging eliminates external fragmentation at the cost of minor internal waste.	konkur-computer-1406 systems
+hazard (noun)	مخاطره (در خط لوله پردازنده) — Synonym: pipeline conflict, risk — Example: Operand forwarding mitigates most data hazards in a 5-stage pipeline.	konkur-computer-1406 systems
+coherence (noun)	انسجام (حافظهٔ نهان چندپردازنده) — Synonym: uniform memory view — Example: MESI snooping maintains cache coherence across processor cores.	konkur-computer-1406 systems
+volatile (adj)	فرّار (پاک‌شونده با قطع برق) — Synonym: temporary, non-persistent — Example: DRAM is volatile memory, whereas flash storage is non-volatile.	konkur-computer-1406 systems
+encapsulation (noun)	کپسوله‌سازی (افزودن سرآیند یا پنهان‌کردن جزئیات) — Synonym: wrapping, information hiding — Example: Each network layer adds its own header through encapsulation.	konkur-computer-1406 systems
+congestion (noun)	ازدحام (ترافیک شبکه) — Synonym: overload, bottlenecking — Example: TCP reduces its congestion window upon detecting packet loss.	konkur-computer-1406 systems
+routing (noun)	مسیریابی — Synonym: path selection — Example: Link-state routing uses Dijkstra's algorithm to build forwarding tables.	konkur-computer-1406 systems
+authentication (noun)	احراز هویت — Synonym: identity verification — Example: Digital signatures provide message authentication and non-repudiation.	konkur-computer-1406 systems
+integrity (noun)	یکپارچگی و دست‌نخوردگی داده — Synonym: intactness, soundness — Example: Cryptographic hashes guarantee data integrity during transmission.	konkur-computer-1406 systems
+confidentiality (noun)	محرمانگی — Synonym: secrecy, privacy — Example: Symmetric encryption ensures confidentiality over untrusted channels.	konkur-computer-1406 systems
+vulnerability (noun)	آسیب‌پذیری امنیتی — Synonym: weakness, flaw — Example: Buffer overflows remain a classic memory-safety vulnerability.	konkur-computer-1406 systems
+immutable (adj)	تغییرناپذیر — Synonym: unchangeable, constant — Example: Immutable data structures simplify safe sharing across threads.	konkur-computer-1406 systems
+overhead (noun)	سربار (هزینهٔ اضافی زمان یا حافظه) — Synonym: extra cost, administrative burden — Example: Kernel-level threads incur higher context-switch overhead than coroutines.	konkur-computer-1406 systems
+granularity (noun)	ریزدانگی، مقیاس تفکیک — Synonym: level of detail — Example: Row-level locking offers finer granularity than table-level locking.	konkur-computer-1406 systems
+atomicity (noun)	اتمیک‌بودن (همه یا هیچ در تراکنش) — Synonym: indivisibility — Example: Write-ahead logging enforces transaction atomicity after crashes.	konkur-computer-1406 systems
+isolation (noun)	انزوا، جداسازی هم‌زمان — Synonym: separation — Example: Strict two-phase locking guarantees serializable transaction isolation.	konkur-computer-1406 systems
+allocation (noun)	تخصیص (حافظه یا منبع) — Synonym: assignment, allotment — Example: Indexed file allocation supports fast direct access to disk blocks.	konkur-computer-1406 systems
+interrupt (noun/verb)	وقفه (سیگنال سخت‌افزاری یا نرم‌افزاری) — Synonym: hardware signal, suspend — Example: An I/O interrupt notifies the CPU that a disk transfer has finished.	konkur-computer-1406 systems
+locality (noun)	محلیت (زمانی و مکانی در حافظه) — Synonym: spatial/temporal proximity — Example: Cache hierarchies succeed because programs exhibit strong locality of reference.	konkur-computer-1406 systems
+bandwidth (noun)	پهنای باند (ظرفیت انتقال) — Synonym: data transfer capacity — Example: Compression saves network bandwidth at the expense of CPU cycles.	konkur-computer-1406 systems
+scalability (noun)	مقیاس‌پذیری — Synonym: growth adaptability — Example: Stateless microservices improve horizontal scalability under load spikes.	konkur-computer-1406 systems
+albeit (conj)	اگرچه، هرچند (بسیار پرتکرار در کلوزتست) — Synonym: although, even though — Example: The model achieved high accuracy, albeit with higher training cost.	konkur-computer-1406 ai-cloze
+whereas (conj)	در حالی که (مقایسهٔ تضاد) — Synonym: while, in contrast — Example: BFS uses a queue, whereas DFS relies on a stack.	konkur-computer-1406 ai-cloze
+nonetheless (adv)	با این حال، با وجود این — Synonym: nevertheless, however — Example: Quicksort has O(n^2) worst case; nonetheless, it is fast in practice.	konkur-computer-1406 ai-cloze
+consequently (adv)	در نتیجه، در پی آن — Synonym: therefore, hence — Example: The graph contains a negative cycle; consequently, no shortest path exists.	konkur-computer-1406 ai-cloze
+conversely (adv)	برعکس، به عکس — Synonym: on the contrary, inversely — Example: Every regular language is context-free; conversely, not all CFLs are regular.	konkur-computer-1406 ai-cloze
+pertaining to (prep)	مربوط به، در ارتباط با — Synonym: relating to, regarding — Example: Metadata stores fields pertaining to file permissions and timestamps.	konkur-computer-1406 ai-cloze
+entail (verb)	مستلزم بودن، در پی داشتن (منطق: استلزام) — Synonym: involve, logically imply — Example: A knowledge base entails a query if every satisfying model makes it true.	konkur-computer-1406 ai-cloze
+infer (verb)	استنتاج کردن، استنباط کردن — Synonym: deduce, conclude — Example: Bayesian networks infer posterior probabilities from observed evidence.	konkur-computer-1406 ai-cloze
+stochastic (adj)	تصادفی، غیرقطعیِ احتمالی — Synonym: probabilistic, random — Example: Stochastic gradient descent estimates updates using mini-batches.	konkur-computer-1406 ai-cloze
+posterior (adj/noun)	پسین (احتمال پس از مشاهدهٔ شواهد) — Synonym: updated conditional probability — Example: Naive Bayes classifies samples by maximizing the posterior probability.	konkur-computer-1406 ai-cloze
+overfitting (noun)	بیش‌برازش (حفظ کردن دادهٔ آموزش) — Synonym: high variance memorization — Example: Dropout and L2 regularization help prevent overfitting in neural nets.	konkur-computer-1406 ai-cloze
+generalization (noun)	تعمیم‌پذیری (عملکرد روی دادهٔ ندیده) — Synonym: out-of-sample performance — Example: Cross-validation estimates a classifier's generalization error.	konkur-computer-1406 ai-cloze
+discriminative (adj)	تمییزدهنده (مدل مستقیم مرز تصمیم) — Synonym: boundary-learning — Example: Logistic regression is discriminative, whereas Naive Bayes is generative.	konkur-computer-1406 ai-cloze
+generative (adj)	مولد (مدل توزیع توأم داده‌ها) — Synonym: joint-distribution model — Example: Generative models learn P(X, Y) and can sample new instances.	konkur-computer-1406 ai-cloze
+adversarial (adj)	تخاصمی، حریف‌محور (بازی و امنیت هوش) — Synonym: competitive, opponent-based — Example: Minimax search models adversarial two-player zero-sum games.	konkur-computer-1406 ai-cloze
+admissible (adj)	قابل قبول (در A*: کمتر یا مساوی هزینهٔ واقعی) — Synonym: optimistic, valid — Example: Tree-search A* guarantees optimality when its heuristic is admissible.	konkur-computer-1406 ai-cloze
+consistent (adj)	سازگار (یکنوا در گراف A*) — Synonym: monotonic, coherent — Example: Every consistent heuristic in A* is also admissible.	konkur-computer-1406 ai-cloze
+inference (noun)	استنتاج (در منطق یا زمان اجرای مدل) — Synonym: deduction, reasoning — Example: Resolution is a sound and refutation-complete inference rule.	konkur-computer-1406 ai-cloze
+utility (noun)	مطلوبیت (تابع ارزش در تصمیم‌گیری هوش) — Synonym: usefulness, expected value — Example: Rational agents act to maximize expected utility under uncertainty.	konkur-computer-1406 ai-cloze
+constraint (noun)	قید، محدودیت (در مسائل CSP) — Synonym: restriction, condition — Example: Arc consistency tightens domains before backtracking in a CSP.	konkur-computer-1406 ai-cloze
+notwithstanding (prep/adv)	علی‌رغم، با وجود — Synonym: despite, in spite of — Example: Notwithstanding its simplicity, Naive Bayes excels on text classification.	konkur-computer-1406 ai-cloze
+thereby (adv)	بدین وسیله، از این طریق — Synonym: thus, by that means — Example: Hashing maps keys directly to indices, thereby avoiding linear scans.	konkur-computer-1406 ai-cloze
