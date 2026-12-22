@@ -25,9 +25,13 @@ Open **120-word high-frequency English academic & technical vocabulary dataset**
 2. Open Anki → **File → Import** → choose the `.tsv` file (Tab-separated, Field 1 = Front, Field 2 = Back, Field 3 = Tags).
 3. Or skip installation and review immediately in your browser at **[kunkurcomputer.ir/english-vocab](https://kunkurcomputer.ir/english-vocab)**.
 
-## Related Open Resources from [kunkurcomputer.ir](https://kunkurcomputer.ir)
+## Related Open Resources from [کنکور ارشد کامپیوتر ۱۴۰۶ — kunkurcomputer.ir](https://kunkurcomputer.ir/)
 
-- [Complete Master Computer 1406 Guide (Set 1277)](https://kunkurcomputer.ir/guides/master-computer-engineering-1406)
+- [مرجع کنکور ارشد کامپیوتر ۱۴۰۶ (11 Subjects, 8,123 Solved Questions & 13 Free Tools)](https://kunkurcomputer.ir/)
+- [English Reading Comprehension & Cloze Strategy (1406)](https://kunkurcomputer.ir/guides/master-computer-english-reading-and-cloze-strategy-1406)
+- [1406 Study Planner & Live Countdown (PDF)](https://kunkurcomputer.ir/study-planner)
+- [20% GPA Impact & Approximate 1-2-4 Taraz Simulator](https://kunkurcomputer.ir/gpa-calculator)
+- [Printable Single-Page A4 1406 Exam Map Poster](https://kunkurcomputer.ir/poster-1406)
 - [17-Year Question Budget Heatmap](https://kunkurcomputer.ir/budget)
 - [Free 1406 Rank Estimator (1,982 Scorecards)](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
 - [PhD 1406 Hub & 177 Past PDF Booklets](https://kunkurcomputer.ir/phd)
