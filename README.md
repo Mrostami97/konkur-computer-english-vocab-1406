@@ -39,3 +39,9 @@ Open **120-word high-frequency English academic & technical vocabulary dataset**
 - [Anonymized Iran CS Apply Dataset (1,136 Decisions, 50 Universities)](https://kunkurcomputer.ir/apply) · [Open Data Repo](https://github.com/Mrostami97/iran-cs-apply-1136-open-data)
 - [Michigan Tech PhD Apply & AI Seminar + Student Evidence](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech)
 - [PhD 1406 Hub & 177 Past PDF Booklets](https://kunkurcomputer.ir/phd)
+
+## Companion 1406 English Grammar, Reading & Self-Study Guides
+
+- [Konkur Computer English Grammar, Clauses & Technical CS Terms (1406)](https://kunkurcomputer.ir/guides/master-computer-english-grammar-and-cs-terms-1406)
+- [Reading Comprehension & Cloze Test Strategy for 1406 CS Exam](https://kunkurcomputer.ir/guides/master-computer-english-reading-and-cloze-strategy-1406)
+- [100% Free Self-Study Roadmap & Free-First Courses/Question Bank](https://kunkurcomputer.ir/guides/master-computer-free-courses-and-self-study-1406) · [Store (Try Free First)](https://kunkurcomputer.ir/products)
