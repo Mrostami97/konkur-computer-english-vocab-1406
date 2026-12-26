@@ -34,4 +34,8 @@ Open **120-word high-frequency English academic & technical vocabulary dataset**
 - [Printable Single-Page A4 1406 Exam Map Poster](https://kunkurcomputer.ir/poster-1406)
 - [17-Year Question Budget Heatmap](https://kunkurcomputer.ir/budget)
 - [Free 1406 Rank Estimator (1,982 Scorecards)](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
+- [137 High-Frequency 1406 Syllabus Topics Hub (8,199 Questions)](https://kunkurcomputer.ir/topics)
+- [1406 Subjects & 1-2-4 Coefficients](https://kunkurcomputer.ir/guides/master-computer-engineering-subjects-1406) · [1406 Textbooks & References](https://kunkurcomputer.ir/articles/master-computer-references-1406)
+- [Anonymized Iran CS Apply Dataset (1,136 Decisions, 50 Universities)](https://kunkurcomputer.ir/apply) · [Open Data Repo](https://github.com/Mrostami97/iran-cs-apply-1136-open-data)
+- [Michigan Tech PhD Apply & AI Seminar + Student Evidence](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech)
 - [PhD 1406 Hub & 177 Past PDF Booklets](https://kunkurcomputer.ir/phd)
